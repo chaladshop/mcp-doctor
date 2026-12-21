@@ -1,0 +1,15 @@
+{
+  "name": "mcp-doctor",
+  "version": "0.1.0",
+  "description": "Zero-Dependency MCP Server & Agent Skill Health Auditor, Latency Benchmarker & stdio MCP Server",
+  "contextFileName": "skills/mcp-doctor/SKILL.md",
+  "mcpServers": {
+    "mcp-doctor": {
+      "command": "python3",
+      "args": [
+        "mcp_doctor.py",
+        "mcp"
+      ]
+    }
+  }
+}

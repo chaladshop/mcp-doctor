@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "mcp-doctor": {
+      "command": "python3",
+      "args": [
+        "mcp_doctor.py",
+        "mcp"
+      ],
+      "env": {}
+    }
+  }
+}
