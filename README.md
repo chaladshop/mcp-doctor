@@ -1,6 +1,8 @@
 # mcp-doctor
 
-![mcp-doctor live stdio JSON-RPC probe demo](https://www.chaladshop.store/demos/media/demo-mcp-doctor.gif)
+[![mcp-doctor 29s narrated HD demo](https://www.chaladshop.store/demos/media/demo-mcp-doctor.gif)](https://www.chaladshop.store/demos/media/demo-mcp-doctor.mp4)
+
+> 🎬 **[Watch the 29-second narrated 1280×720 HD demo (with audio) ↗](https://www.chaladshop.store/demos/media/demo-mcp-doctor.mp4)** · **[Live Storefront & SHA-256 Manifest](https://www.chaladshop.store/)**
 
 **Zero-Dependency MCP Server & Agent Skill Health Auditor, Latency Benchmarker & stdio MCP Server**
 
