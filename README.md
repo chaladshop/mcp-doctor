@@ -1,5 +1,7 @@
 # mcp-doctor
 
+![mcp-doctor live stdio JSON-RPC probe demo](https://www.chaladshop.store/demos/media/demo-mcp-doctor.gif)
+
 **Zero-Dependency MCP Server & Agent Skill Health Auditor, Latency Benchmarker & stdio MCP Server**
 
 Spawn and benchmark any local stdio MCP server (JSON-RPC 2.0 handshake latency + tool schema validation) and audit MCP/Skill repos for Glama, Claude, Cursor, CI, and secret-hygiene readiness (0-100 score).
